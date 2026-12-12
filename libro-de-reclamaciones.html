@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Libro de Reclamaciones | Viajes Gepiclub</title>
+  <link rel="icon" href="assets/images/logo.jpg">
+  <link rel="stylesheet" href="externos/fonts.googleapis.com/css2-35411fddc7.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/data.js" defer></script>
+  <script src="assets/catalogo.js" defer></script>
+  <script src="assets/site.js" defer></script>
+</head>
+<body data-page="complaints">
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <div id="encabezado"></div>
+  <main id="contenido">
+    <section class="page-intro ">
+      <div class="shell">
+        <h1>Libro de Reclamaciones</h1>
+        <p>Canal de Viajes Gepiclub para quejas y reclamos sobre productos o servicios.</p>
+      </div>
+    </section>
+    <section class="section shell claim-layout" aria-label="Hoja de reclamación">
+      <div class="contact-panel">
+        <div id="libro-canal" hidden>
+          <h2>Presenta tu queja o reclamo</h2>
+          <p class="lead">Completa la hoja oficial y conserva tu copia o código de registro.</p>
+          <a id="abrir-libro" class="button button-pink">Abrir el Libro de Reclamaciones</a>
+        </div>
+        <div id="libro-vista-previa">
+          <h2>Hoja de reclamación</h2>
+          <p class="claim-notice" id="aviso-libro"><strong>Vista previa.</strong> El envío digital está pendiente de habilitación. Para consultar cómo presentar una queja o reclamo, comunícate con la agencia.</p>
+          <fieldset class="form-grid claim-fields" disabled aria-describedby="aviso-libro">
+            <legend>Datos de la hoja</legend>
+            <label class="field">Fecha <input type="date"></label>
+            <label class="field">Tipo
+              <select><option>Elige una opción</option><option>Reclamo</option><option>Queja</option></select>
+            </label>
+            <label class="field">Nombres y apellidos <input type="text"></label>
+            <label class="field">DNI o documento de identidad <input type="text"></label>
+            <label class="field field-wide">Domicilio <input type="text"></label>
+            <label class="field">Correo electrónico <input type="email"></label>
+            <label class="field">Teléfono <input type="tel"></label>
+            <label class="field field-wide">Datos del padre, madre o representante, si corresponde <input type="text"></label>
+            <label class="field">Producto o servicio <input type="text"></label>
+            <label class="field">Monto reclamado (S/) <input type="text"></label>
+            <label class="field field-wide">Detalle de lo ocurrido <textarea></textarea></label>
+            <label class="field field-wide">¿Qué solución solicitas? <textarea></textarea></label>
+          </fieldset>
+        </div>
+      </div>
+      <aside class="contact-aside claim-aside">
+        <img class="claim-mark" src="assets/images/libro-reclamaciones-virtual.png" alt="" width="320" height="220" decoding="async">
+        <h3>Cómo funciona</h3>
+        <dl>
+          <dt>Reclamo</dt><dd>Si tienes un problema con el producto o servicio que compraste o contrataste.</dd>
+          <dt>Queja</dt><dd>Si tienes una disconformidad con la atención recibida.</dd>
+          <dt>Plazo de respuesta</dt><dd>El proveedor debe responder en un máximo de 15 días hábiles.</dd>
+        </dl>
+        <a class="text-link" href="https://consumidor.gob.pe/libro-de-reclamaciones/">Consultar la guía del Indecopi</a>
+        <div id="libro-consulta">
+          <a class="button button-outline" href="tel:+51995695000">Llamar a Viajes Gepiclub</a>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <div id="pie"></div>
+</body>
+</html>

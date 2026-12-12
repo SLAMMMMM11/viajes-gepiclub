@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cotiza tu viaje | Viajes Gepiclub</title>
+  <link rel="icon" href="assets/images/logo.jpg">
+  <link rel="stylesheet" href="externos/fonts.googleapis.com/css2-35411fddc7.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/data.js" defer></script>
+  <script src="assets/catalogo.js" defer></script>
+  <script src="assets/site.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <div id="encabezado"></div>
+  <main id="contenido">
+    <section class="page-intro page-intro-picture page-intro-contact">
+      <div class="shell">
+        <h1>Cotiza tu viaje</h1>
+        <p>Cuéntanos qué viaje tienes en mente. Podrás revisar tu mensaje antes de abrir WhatsApp.</p>
+      </div>
+    </section>
+    <section class="section shell">
+      <div class="contact-grid">
+        <div class="contact-panel">
+          <h2>Tu consulta</h2>
+          <p id="paquete-elegido" class="lead" hidden></p>
+          <form id="cotizacion" class="form-grid">
+            <label class="field">Nombre
+              <input name="nombre" autocomplete="name" placeholder="Tu nombre" maxlength="80">
+            </label>
+            <label class="field">Destino o servicio
+              <input name="destino" required placeholder="Ej. Cusco" maxlength="100">
+            </label>
+            <label class="field">Ciudad de salida
+              <input name="origen" value="Lima" maxlength="50">
+            </label>
+            <label class="field">Personas
+              <input name="personas" type="number" min="1" max="30" value="2" required>
+            </label>
+            <label class="field">Salida aproximada
+              <input name="salida" type="date">
+            </label>
+            <label class="field">Regreso aproximado
+              <input name="regreso" type="date">
+            </label>
+            <label class="field field-wide">Cuéntanos más (opcional)
+              <textarea name="mensaje" maxlength="650" placeholder="Ej. Queremos incluir hospedaje y traslados."></textarea>
+            </label>
+            <div class="field-wide">
+              <button class="button button-pink" type="submit">Preparar mensaje</button>
+            </div>
+          </form>
+          <section id="borrador" class="draft" hidden aria-label="Mensaje preparado">
+            <label class="field">Mensaje listo para revisar
+              <textarea id="texto-consulta"></textarea>
+            </label>
+            <div class="draft-actions">
+              <a id="enviar-consulta" class="button button-whatsapp" target="_blank" rel="noopener noreferrer">
+                <img class="whatsapp-icon" src="assets/images/whatsapp.png" alt="" width="18" height="18"> Abrir WhatsApp
+              </a>
+              <button id="copiar-consulta" class="button button-outline" type="button">Copiar mensaje</button>
+            </div>
+            <p id="estado-consulta" class="form-status" role="status"></p>
+          </section>
+        </div>
+        <aside class="contact-aside">
+          <h3>Atención de Viajes Gepiclub</h3>
+          <p>Indica en tu consulta si prefieres un vuelo, hospedaje o un itinerario completo.</p>
+          <a class="text-link" data-tel href="tel:+51995695000">+51 995 695 000</a>
+          <p><a class="text-link" href="libro-de-reclamaciones.html">Libro de Reclamaciones</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="pie"></div>
+</body>
+</html>
